@@ -1,0 +1,174 @@
+[
+  {
+    "index": 0,
+    "sentence": "[00:00:01] INTERVIEWER: Thanks for joining today."
+  },
+  {
+    "index": 1,
+    "sentence": "For the record, can you state your full name?"
+  },
+  {
+    "index": 2,
+    "sentence": "[00:00:05] PARTICIPANT: Yeah, sure."
+  },
+  {
+    "index": 3,
+    "sentence": "My name is [[NAME]], but most people call me [[NAME]]."
+  },
+  {
+    "index": 4,
+    "sentence": "[00:00:12] INTERVIEWER: And who do you currently work for?"
+  },
+  {
+    "index": 5,
+    "sentence": "[00:00:15] PARTICIPANT: I’m a senior systems analyst at [[ORG]], based out of [[LOCATION]], [[LOCATION]]."
+  },
+  {
+    "index": 6,
+    "sentence": "[00:00:23] INTERVIEWER: Great."
+  },
+  {
+    "index": 7,
+    "sentence": "And just to confirm, what’s the best email to reach you?"
+  },
+  {
+    "index": 8,
+    "sentence": "[00:00:27] PARTICIPANT: You can use [[EMAIL]], that’s probably easiest."
+  },
+  {
+    "index": 9,
+    "sentence": "[00:00:33] INTERVIEWER: Got it."
+  },
+  {
+    "index": 10,
+    "sentence": "And a phone number?"
+  },
+  {
+    "index": 11,
+    "sentence": "[00:00:36] PARTICIPANT: Sure, my cell is [[PHONE]], but if that doesn’t work you can try [[PHONE]]."
+  },
+  {
+    "index": 12,
+    "sentence": "[00:00:45] INTERVIEWER: For compliance purposes, I need to confirm your date of birth."
+  },
+  {
+    "index": 13,
+    "sentence": "[00:00:49] PARTICIPANT: Yeah, my date of birth is January 14, 1986."
+  },
+  {
+    "index": 14,
+    "sentence": "[00:00:55] INTERVIEWER: Thank you."
+  },
+  {
+    "index": 15,
+    "sentence": "And this is just for identity verification, but can you confirm the last four of your SSN?"
+  },
+  {
+    "index": 16,
+    "sentence": "[00:01:00] PARTICIPANT: It’s actually the full thing here on the form — [[SSN]]."
+  },
+  {
+    "index": 17,
+    "sentence": "[00:01:06] INTERVIEWER: Understood."
+  },
+  {
+    "index": 18,
+    "sentence": "Let’s move on."
+  },
+  {
+    "index": 19,
+    "sentence": "[00:01:09] PARTICIPANT: Just to add, I previously worked at [[ORG]] in [[LOCATION]] before relocating to [[LOCATION]]."
+  },
+  {
+    "index": 20,
+    "sentence": "[00:01:17] INTERVIEWER: And your manager there was?"
+  },
+  {
+    "index": 21,
+    "sentence": "[00:01:19] PARTICIPANT: That was Dr. [[NAME]]."
+  },
+  {
+    "index": 22,
+    "sentence": "She’s now the VP of Operations at [[ORG]]."
+  },
+  {
+    "index": 23,
+    "sentence": "[00:01:25] INTERVIEWER: Okay."
+  },
+  {
+    "index": 24,
+    "sentence": "Switching topics now."
+  },
+  {
+    "index": 25,
+    "sentence": "[00:01:27] PARTICIPANT: One thing I should mention — my sister, [[NAME]], also works in the industry, but at a different firm."
+  },
+  {
+    "index": 26,
+    "sentence": "[00:01:35] INTERVIEWER: Thanks for clarifying."
+  },
+  {
+    "index": 27,
+    "sentence": "[00:01:37] PARTICIPANT: Oh, and if you need to mail anything, my old address was [[LOCATION]], [[LOCATION]], [[LOCATION]], but I don’t live there anymore."
+  },
+  {
+    "index": 28,
+    "sentence": "[00:01:49] INTERVIEWER: Noted."
+  },
+  {
+    "index": 29,
+    "sentence": "[00:01:50] PARTICIPANT: Sorry, this is all a bit scattered — interviews always make me ramble."
+  },
+  {
+    "index": 30,
+    "sentence": "[00:02:00] INTERVIEWER: No worries at all."
+  },
+  {
+    "index": 31,
+    "sentence": "[00:02:02] PARTICIPANT: If anything urgent comes up, you can also reach me at [[EMAIL]] — I check that more often than my work email."
+  },
+  {
+    "index": 32,
+    "sentence": "[00:02:12] INTERVIEWER: Do you have any medical conditions we should be aware of?"
+  },
+  {
+    "index": 33,
+    "sentence": "[00:02:16] PARTICIPANT: Well, I'm diabetic and take metformin daily."
+  },
+  {
+    "index": 34,
+    "sentence": "My doctor is [[NAME]] over at the [[LOCATION]] clinic."
+  },
+  {
+    "index": 35,
+    "sentence": "[00:02:25] INTERVIEWER: And for the background check, we'll need your driver's license number."
+  },
+  {
+    "index": 36,
+    "sentence": "[00:02:30] PARTICIPANT: Sure, it's D-4829-1156-3302, issued in [[LOCATION]]."
+  },
+  {
+    "index": 37,
+    "sentence": "[00:02:38] PARTICIPANT: Oh, and my employee ID at Horizon is HVS-8842 if that helps with anything."
+  },
+  {
+    "index": 38,
+    "sentence": "[00:02:45] INTERVIEWER: What about banking info for direct deposit?"
+  },
+  {
+    "index": 39,
+    "sentence": "[00:02:48] PARTICIPANT: My Chase account ends in 7743, routing is 021000021."
+  },
+  {
+    "index": 40,
+    "sentence": "[00:02:55] PARTICIPANT: My wife [[NAME]] handles most of our finances though — she's better at that stuff than me."
+  },
+  {
+    "index": 41,
+    "sentence": "[00:03:02] INTERVIEWER: Okay, thank you."
+  },
+  {
+    "index": 42,
+    "sentence": "That concludes the interview."
+  }
+]

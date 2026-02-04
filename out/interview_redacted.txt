@@ -1,0 +1,65 @@
+[00:00:01] INTERVIEWER: Thanks for joining today. For the record, can you state your full name?
+
+[00:00:05] PARTICIPANT: Yeah, sure. My name is [[NAME]], but most people call me [[NAME]].
+
+[00:00:12] INTERVIEWER: And who do you currently work for?
+
+[00:00:15] PARTICIPANT: I’m a senior systems analyst at [[ORG]], based out of [[LOCATION]], [[LOCATION]].
+
+[00:00:23] INTERVIEWER: Great. And just to confirm, what’s the best email to reach you?
+
+[00:00:27] PARTICIPANT: You can use [[EMAIL]], that’s probably easiest.
+
+[00:00:33] INTERVIEWER: Got it. And a phone number?
+
+[00:00:36] PARTICIPANT: Sure, my cell is [[PHONE]], but if that doesn’t work you can try [[PHONE]].
+
+[00:00:45] INTERVIEWER: For compliance purposes, I need to confirm your date of birth.
+
+[00:00:49] PARTICIPANT: Yeah, my [[DOB]].
+
+[00:00:55] INTERVIEWER: Thank you. And this is just for identity verification, but can you confirm the last four of your SSN?
+
+[00:01:00] PARTICIPANT: It’s actually the full thing here on the form — [[SSN]].
+
+[00:01:06] INTERVIEWER: Understood. Let’s move on.
+
+[00:01:09] PARTICIPANT: Just to add, I previously worked at [[ORG]] in [[LOCATION]] before relocating to [[LOCATION]].
+
+[00:01:17] INTERVIEWER: And your manager there was?
+
+[00:01:19] PARTICIPANT: That was Dr. [[NAME]]. She’s now the VP of Operations at [[ORG]].
+
+[00:01:25] INTERVIEWER: Okay. Switching topics now.
+
+[00:01:27] PARTICIPANT: One thing I should mention — my sister, [[NAME]], also works in the industry, but at a different firm.
+
+[00:01:35] INTERVIEWER: Thanks for clarifying.
+
+[00:01:37] PARTICIPANT: Oh, and if you need to mail anything, my old address was [[LOCATION]], [[LOCATION]], [[LOCATION]], but I don’t live there anymore.
+
+[00:01:49] INTERVIEWER: Noted.
+
+[00:01:50] PARTICIPANT: Sorry, this is all a bit scattered — interviews always make me ramble.
+
+[00:02:00] INTERVIEWER: No worries at all.
+
+[00:02:02] PARTICIPANT: If anything urgent comes up, you can also reach me at [[EMAIL]] — I check that more often than my work email.
+
+[00:02:12] INTERVIEWER: Do you have any medical conditions we should be aware of?
+
+[00:02:16] PARTICIPANT: Well, I'm diabetic and take metformin daily. My doctor is [[NAME]] over at the [[LOCATION]] clinic.
+
+[00:02:25] INTERVIEWER: And for the background check, we'll need your driver's license number.
+
+[00:02:30] PARTICIPANT: Sure, it's D-4829-1156-3302, issued in [[LOCATION]].
+
+[00:02:38] PARTICIPANT: Oh, and my employee ID at Horizon is HVS-8842 if that helps with anything.
+
+[00:02:45] INTERVIEWER: What about banking info for direct deposit?
+
+[00:02:48] PARTICIPANT: My Chase account ends in 7743, routing is 021000021.
+
+[00:02:55] PARTICIPANT: My wife [[NAME]] handles most of our finances though — she's better at that stuff than me.
+
+[00:03:02] INTERVIEWER: Okay, thank you. That concludes the interview.

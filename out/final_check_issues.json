@@ -1,0 +1,78 @@
+[
+  {
+    "index": 13,
+    "sentence": "[00:00:49] PARTICIPANT: Yeah, my date of birth is January 14, 1986.",
+    "issues": [
+      {
+        "type": "Date of Birth",
+        "value": "January 14, 1986",
+        "replacement": "[[DOB]]"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "sentence": "And this is just for identity verification, but can you confirm the last four of your SSN?",
+    "issues": [
+      {
+        "type": "SSN fragment",
+        "value": "last four of your SSN",
+        "replacement": "[[SSN]]"
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "sentence": "[00:02:16] PARTICIPANT: Well, I'm diabetic and take metformin daily.",
+    "issues": [
+      {
+        "type": "Medical condition",
+        "value": "diabetic",
+        "replacement": "[[MEDICAL_CONDITION]]"
+      },
+      {
+        "type": "Medication",
+        "value": "metformin",
+        "replacement": "[[MEDICATION]]"
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "sentence": "[00:02:30] PARTICIPANT: Sure, it's D-4829-1156-3302, issued in [[LOCATION]].",
+    "issues": [
+      {
+        "type": "Driver's license number",
+        "value": "D-4829-1156-3302",
+        "replacement": "[[DRIVERS_LICENSE]]"
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "sentence": "[00:02:38] PARTICIPANT: Oh, and my employee ID at Horizon is HVS-8842 if that helps with anything.",
+    "issues": [
+      {
+        "type": "Employee ID",
+        "value": "HVS-8842",
+        "replacement": "[[EMPLOYEE_ID]]"
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "sentence": "[00:02:48] PARTICIPANT: My Chase account ends in 7743, routing is 021000021.",
+    "issues": [
+      {
+        "type": "Bank account number",
+        "value": "ends in 7743",
+        "replacement": "[[BANK_ACCOUNT]]"
+      },
+      {
+        "type": "Routing number",
+        "value": "021000021",
+        "replacement": "[[ROUTING_NUMBER]]"
+      }
+    ]
+  }
+]
